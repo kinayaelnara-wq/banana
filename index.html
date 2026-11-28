@@ -70,6 +70,52 @@
         <p>Terima kasih sudah berkunjung ke Bu Nana!</p>
     </footer>
 
+<!-- Modal Konfirmasi Pembayaran QRIS -->
+<div id="modalPembayaran" class="modal">
+    <div class="modal-content pembayaran-content">
+        <span class="close" onclick="tutupPembayaran()">&times;</span>
+
+        <div id="halamanPembayaran">
+            <div class="pembayaran-header">
+                <h2>Pembayaran QRIS</h2>
+                <p>Silakan periksa pesanan sebelum melanjutkan.</p>
+            </div>
+
+            <div id="rincianPembayaran" class="rincian-pembayaran"></div>
+
+            <div class="simulasi-info">
+                <b>Informasi:</b><br>
+        
+            </div>
+
+            <button class="btn-konfirmasi" onclick="konfirmasiPembayaran()">
+                Simulasikan Pembayaran Berhasil
+            </button>
+
+            <button class="btn-batal" onclick="tutupPembayaran()">
+                Kembali
+            </button>
+        </div>
+
+        <div id="halamanBerhasil" style="display:none;">
+            <div class="status-berhasil">
+                <div class="ikon-berhasil">✓</div>
+                <h2>Pembayaran Berhasil!</h2>
+                <p id="pesanPembayaran"></p>
+
+                <div class="konfirmasi-nota">
+                    Pembayaran dikonfirmasi melalui metode QRIS.
+                </div>
+
+                <button class="btn-konfirmasi" onclick="buatNotaSetelahBayar()">
+                    Lanjut ke Pembuatan Nota
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
     <!-- Modal Nota Digital -->
     <div id="modalNota" class="modal">
         <div class="modal-content">
