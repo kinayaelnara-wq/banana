@@ -555,3 +555,59 @@ function kirimWANota() {
 
     alert("Nota siap dikirim melalui WhatsApp. Tekan tombol Kirim di WhatsApp untuk menyelesaikan pengiriman.");
 }
+// ===== FITUR PENCARIAN MENU =====
+document.addEventListener("DOMContentLoaded", function () {
+    const kolomCari = document.getElementById("cariMenu");
+    const daftarMenu = document.getElementById("menuMakanan");
+
+    if (!kolomCari || !daftarMenu) return;
+
+    kolomCari.addEventListener("input", function () {
+        const kataKunci = kolomCari.value.toLowerCase();
+        const semuaMenu = daftarMenu.children;
+
+        Array.from(semuaMenu).forEach(function (menu) {
+            const namaMenu = menu.innerText.toLowerCase();
+
+            menu.style.display = namaMenu.includes(kataKunci)
+                ? ""
+                : "none";
+        });
+    });
+});
+// ===== FITUR PENCARIAN MENU MINUMAN =====
+document.addEventListener("DOMContentLoaded", function () {
+    const kolomCari = document.getElementById("cariMinuman");
+    const daftarMenu = document.getElementById("menuMinuman");
+
+    if (!kolomCari || !daftarMenu) return;
+
+    kolomCari.addEventListener("input", function () {
+        const kataKunci = kolomCari.value.toLowerCase();
+        const semuaMenu = daftarMenu.children;
+
+        Array.from(semuaMenu).forEach(function (menu) {
+            const namaMenu = menu.innerText.toLowerCase();
+
+            menu.style.display = namaMenu.includes(kataKunci)
+                ? ""
+                : "none";
+        });
+    });
+});
+// ===== SLIDE OTOMATIS BANNER BU NANA =====
+document.addEventListener("DOMContentLoaded", function () {
+    const semuaSlide = document.querySelectorAll(".banner-slide");
+
+    if (semuaSlide.length === 0) return;
+
+    let slideAktif = 0;
+
+    setInterval(function () {
+        semuaSlide[slideAktif].classList.remove("active");
+
+        slideAktif = (slideAktif + 1) % semuaSlide.length;
+
+        semuaSlide[slideAktif].classList.add("active");
+    }, 4000);
+});
