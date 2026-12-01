@@ -16,18 +16,68 @@
 <body>
     <!-- HEADER HANYA SATU -->
     <header>
+    <div class="header-content">
         <h1>🍽️ Lotek & Kupat Tahu Bu Nana</h1>
-        <p>Silakan pilih makanan favorit kamu!</p>
+        <p>Pesan makanan favoritmu dengan mudah!</p>
+
         <h3 id="infoMeja">Nomor Meja: -</h3>
+
         <nav>
             <a href="index.html">🍛 Menu Makanan</a>
             <a href="minuman.html">🥤 Menu Minuman</a>
         </nav>
-    </header>
+    </div>
+</header>
+    <!-- Banner Slide Promosi -->
+<section class="banner-slider">
 
-    <main class="container">
-        <h2>Menu Makanan</h2>
-        <div class="menu" id="menuMakanan"></div>
+    <div class="banner-slide active">
+        <div class="banner-image">
+            <img src="gambar/lotek.jpg" alt="Lotek Bu Nana">
+        </div>
+        <div class="banner-text">
+            <p>MENU FAVORIT PELANGGAN</p>
+            <h2>Lotek Khas Bu Nana</h2>
+            <span>Sayuran segar dengan bumbu kacang khas yang nikmat!</span>
+        </div>
+    </div>
+
+    <div class="banner-slide">
+        <div class="banner-image">
+            <img src="gambar/kupat-tahu.jpg" alt="Kupat Tahu Bu Nana">
+        </div>
+        <div class="banner-text">
+            <p>LEZAT DAN MENGGUGAH SELERA</p>
+            <h2>Kupat Tahu Spesial</h2>
+            <span>Perpaduan ketupat, tahu, dan bumbu khas Bu Nana.</span>
+        </div>
+    </div>
+
+    <div class="banner-slide">
+        <div class="banner-image">
+            <img src="gambar/nasi-ayam-geprek.jpg" alt="Nasi Ayam Geprek">
+        </div>
+        <div class="banner-text">
+            <p>MENU PILIHAN HARI INI</p>
+            <h2>Nasi Ayam Geprek</h2>
+            <span>Nikmati ayam geprek dengan sambal yang menggugah selera!</span>
+        </div>
+    </div>
+
+</section>
+<main class="container">
+    <h2>Menu Makanan</h2>
+
+    <!-- Kolom Pencarian -->
+    <div class="search-menu">
+        <input
+            type="text"
+            id="cariMenu"
+            placeholder="🔍 Cari makanan favoritmu..."
+        >
+    </div>
+
+    <div class="menu" id="menuMakanan"></div>
 
         <section id="keranjang">
             <h2>Pesanan Kamu</h2>
